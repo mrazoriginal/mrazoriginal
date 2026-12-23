@@ -1,4 +1,4 @@
-![who-am-i](./assets/how-am-i.gif)
+![who-am-i](./assets/who-am-i.gif)
 
 ---
 
