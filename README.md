@@ -1,12 +1,8 @@
-![Ali — Code • Build • Innovate](./assets/ali-github-banner.gif)
-
-# Ali | Computer Engineering & Technology
-
-**Computer Engineering Student · Software & Systems · Crypto / DeFi**
-
-Building, exploring, and learning across software engineering, computer systems, networking, and decentralized technologies.
+![who-am-i](./assets/how-am-i.gif)
 
 ---
+
+![Ali — Code • Build • Innovate](./assets/ali-github-banner.gif)
 
 ## Focus Areas
 
