@@ -17,6 +17,8 @@ Building, exploring, and learning across software engineering, computer systems,
 
 ## Featured Projects
 
+### [MeshGate VPN](https://github.com/mrazoriginal/MeshGate-VPN)
+
 ### [Ali Crypto House — HardFork](https://github.com/mrazoriginal/Ali-Crypto-House-HardFork)
 A cryptocurrency dashboard with live market data and portfolio-related functionality.
 
