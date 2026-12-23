@@ -18,6 +18,7 @@ Building, exploring, and learning across software engineering, computer systems,
 ## Featured Projects
 
 ### [MeshGate VPN](https://github.com/mrazoriginal/MeshGate-VPN)
+A practical, device-independent guide to turning compatible Windows PCs, Linux machines, or VPS instances into personal VPN exit gateways using Tailscale and WireGuard. Includes setup guides, architecture, security and privacy considerations, and troubleshooting.
 
 ### [Ali Crypto House — HardFork](https://github.com/mrazoriginal/Ali-Crypto-House-HardFork)
 A cryptocurrency dashboard with live market data and portfolio-related functionality.
